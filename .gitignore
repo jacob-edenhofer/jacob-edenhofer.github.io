@@ -42,3 +42,6 @@ next-env.d.ts
 /work/
 
 *.tsbuildinfo
+
+# private working records (plans and handoff), kept off the public repository
+/records/
