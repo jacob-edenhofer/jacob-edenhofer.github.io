@@ -25,11 +25,6 @@ const statusGroups = [
     title: "Work in progress",
     papers: researchByKind.workInProgress,
   },
-  {
-    id: "reviews-and-reports",
-    title: "Book reviews",
-    papers: researchByKind.bookReviews,
-  },
 ];
 
 const themes = [

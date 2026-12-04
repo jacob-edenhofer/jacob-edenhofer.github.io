@@ -23,7 +23,7 @@ Markdown supports ordinary paragraphs, `## Section headings`, `*italics*`, `**bo
 
 To update the CV, replace `public/Jacob_Edenhofer_CV.pdf` with the new PDF using the same filename. Existing CV links will continue to work.
 
-To add a paper, copy an existing object in `app/data/research.ts`. Give it a unique `slug`, set its title, authors, year, status, venue, summary, abstract and links, and choose its `kind` and research `programmes`. The Research page opens by theme; readers can also organise the entries by publication status. The DPhil manuscript is under Climate politics, and book reviews retain their own status. The site sorts papers by year within each group. Keep the quotation marks and commas around the text. The homepage no longer uses the `selected` flags; they remain in the data for reference.
+To add a paper, copy an existing object in `app/data/research.ts`. Give it a unique `slug`, set its title, authors, year, status, venue, summary, abstract and links, and choose its `kind` and research `programmes`. The Research page opens by theme; readers can also organise the entries by publication status. The DPhil manuscript is under Climate politics. Book reviews belong in `app/data/writing.ts`, which lists them under Essays and reviews on the Writing page. The site sorts papers by year within each group. Keep the quotation marks and commas around the text. The homepage no longer uses the `selected` flags; they remain in the data for reference.
 
 ## Preview on your computer
 

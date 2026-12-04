@@ -5,8 +5,7 @@ export type ResearchKind =
   | "publication"
   | "revise-and-resubmit"
   | "working-paper"
-  | "work-in-progress"
-  | "book-review";
+  | "work-in-progress";
 
 export type ResearchItem = {
   slug: string;
@@ -222,19 +221,6 @@ export const research: ResearchItem[] = [
     links: [],
   },
   {
-    slug: "shared-prosperity-review",
-    title: "Shared Prosperity in a Fractured World: A New Economics for the Middle Class, the Global Poor, and Our Climate, by Dani Rodrik (Princeton University Press, Princeton, US, 2025), Pp. 280.",
-    authors: "Jacob Edenhofer and Gabriele Gratton",
-    kind: "book-review",
-    status: "Book review",
-    venue: "Economic Record 102 (338), 476–80",
-    year: "2026",
-    programmes: ["cpe"],
-    summary: "We assess Rodrik’s programme for reconciling prosperity in advanced economies, development opportunities in poorer countries and effective climate policy.",
-    abstract: "We review Dani Rodrik’s case for productivism, which seeks to strengthen democratic stability and prosperity by creating good jobs, increasingly in services. We identify three limitations. First, good jobs and higher wages offer an incomplete basis for economic security, which also depends on affordable essentials and opportunities to accumulate wealth. Unequal access to housing and other assets can also weaken the political coalition supporting the programme. Second, growth driven by services can disproportionately benefit affluent urban populations while employment expands in services with limited scope for productivity growth. Third, unilateral industrial policy presupposes economic and geopolitical power that smaller countries often lack. These countries face tighter fiscal constraints and greater exposure to pressure from powerful states. Cooperation can strengthen their bargaining position while constraining domestic policy choices.",
-    links: [{ label: "Review", href: "https://doi.org/10.1111/1475-4932.70046", category: "research" }],
-  },
-  {
     slug: "technocratic-democracies",
     title: "The Rise and Fall of Technocratic Democracies: Unstable Majorities and Delegation to Technocrats",
     authors: "Gabriele Gratton and Jacob Edenhofer",
@@ -267,7 +253,6 @@ export const researchByKind = {
   reviseAndResubmit: newestFirst(research.filter((paper) => paper.kind === "revise-and-resubmit")),
   workingPapers: newestFirst(research.filter((paper) => paper.kind === "working-paper")),
   workInProgress: [dphilManuscript, ...newestFirst(research.filter((paper) => paper.kind === "work-in-progress"))],
-  bookReviews: newestFirst(research.filter((paper) => paper.kind === "book-review")),
 };
 
 export const researchByProgramme = {
