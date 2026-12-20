@@ -53,7 +53,7 @@ npm start
 
 The existing Sites preview remains available at its previous private address. The configuration in `.openai/hosting.json` records that preview's hosting identifier. GitHub Pages is the intended destination for subsequent publication.
 
-The website uses `https://jacob-edenhofer.github.io/`, configured in `site.config.mjs`, for local links, assets, and social-preview images. Search engines may index it: `app/robots.ts` and `app/sitemap.ts` generate `robots.txt` and `sitemap.xml` during the build, and the homepage carries Person structured data. Only the old `/publications/` redirect page keeps a `noindex` instruction.
+The website uses `https://jacob-edenhofer.github.io/`, configured in `site.config.mjs`, for local links, assets, and social-preview images. Search engines may index it: `app/robots.ts` and `app/sitemap.ts` generate `robots.txt` and `sitemap.xml` during the build, and the homepage carries Person structured data. Each of the six pages gives its canonical address through `alternates.canonical` in its `metadata`. A new page needs the same line and an entry in `app/sitemap.ts`. Only the old `/publications/` redirect page keeps a `noindex` instruction and gives no canonical address.
 
 ## Publish using GitHub Pages
 

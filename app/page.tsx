@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import { siteOrigin, sitePath } from "../site.config.mjs";
 import { Footer } from "./components/Footer";
@@ -29,6 +30,9 @@ const person = {
     "https://www.linkedin.com/in/jacob-edenhofer-403614264/",
   ],
 };
+
+// The title and description come from the layout. The page adds only its canonical address.
+export const metadata: Metadata = { alternates: { canonical: sitePath("/") } };
 
 export default function Home() {
   return (

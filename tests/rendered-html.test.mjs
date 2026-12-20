@@ -59,6 +59,15 @@ test("homepage reflects the requested introduction and navigation", () => {
   assert.match(footer, /https:\/\/www.researchgate.net\/profile\/Jacob-Edenhofer/);
 });
 
+test("every indexable page gives its canonical address", () => {
+  for (const [route, html] of pages) {
+    const canonicals = [...html.matchAll(/<link rel="canonical" href="([^"]+)"/g)].map(([, href]) => href);
+    // The old publications address is a noindex redirect and gives no canonical address.
+    if (route === "/publications/") assert.deepEqual(canonicals, [], route);
+    else assert.deepEqual(canonicals, [`${siteOrigin}${sitePath(route)}`], route);
+  }
+});
+
 test("old publications URL retains a usable research link", () => {
   assert.ok(pages.get("/publications/").includes(`href="${sitePath("/research/#papers")}"`));
 });

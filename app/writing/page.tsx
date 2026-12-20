@@ -15,6 +15,7 @@ import {
 export const metadata: Metadata = {
   title: "Public writing and engagement · Jacob Edenhofer",
   description: "Essays, research summaries, public discussions, and notes on climate policy, political economy, and liberal democracy.",
+  alternates: { canonical: sitePath("/writing/") },
 };
 
 function WritingEntry({ item }: { item: WritingItem }) {

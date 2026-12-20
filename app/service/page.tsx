@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { sitePath } from "../../site.config.mjs";
 import { Footer } from "../components/Footer";
 import { Header } from "../components/Header";
 import { Markdown } from "../components/Markdown";
@@ -6,6 +7,7 @@ import { Markdown } from "../components/Markdown";
 export const metadata: Metadata = {
   title: "Professional service · Jacob Edenhofer",
   description: "Scientific assessment, seminar organisation, and peer review.",
+  alternates: { canonical: sitePath("/service/") },
 };
 
 export default function Page() {

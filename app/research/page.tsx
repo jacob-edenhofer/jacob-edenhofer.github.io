@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { sitePath } from "../../site.config.mjs";
 import { Footer } from "../components/Footer";
 import { Header } from "../components/Header";
 import { PublicationViews } from "../components/PublicationViews";
@@ -6,6 +7,7 @@ import { PublicationViews } from "../components/PublicationViews";
 export const metadata: Metadata = {
   title: "Research · Jacob Edenhofer",
   description: "Research, a DPhil manuscript, and book reviews in comparative political economy, climate politics, populism, and liberal democracy.",
+  alternates: { canonical: sitePath("/research/") },
 };
 
 export default function ResearchPage() {
