@@ -638,6 +638,13 @@ export const threadGroups: ThreadGroup[] = [
     "title": "Other",
     "items": [
       {
+        "id": "2134776377056624933",
+        "title": "My favourite non-fiction books in 2026",
+        "date": "2026-12-20",
+        "language": "English",
+        "kind": "reading-list"
+      },
+      {
         "id": "2085095990592188549",
         "title": "What a failed experiment on gender and climate policy taught us",
         "date": "2026-08-05",
