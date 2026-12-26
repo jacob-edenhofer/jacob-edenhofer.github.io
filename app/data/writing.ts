@@ -28,7 +28,7 @@ export const researchCommentary: WritingItem[] = [
     authors: "With Thiemo Fetzer and Prashant Garg",
     outlet: "Frankfurter Allgemeine Zeitung",
     date: "7 April 2025",
-    href: "https://zeitung.faz.net/faz/wirtschaft/2025-04-07/naehrboden-fuer-populisten/1151252.html#verschenken",
+    href: "https://fazarchiv.faz.net/document?id=FAZ__b091da20112bf712b97f8a2987f762b9d8f89047",
   },
   {
     title: "When and Why Compensation Can Unlock the Green Energy Transition",

@@ -123,7 +123,7 @@ export const research: ResearchItem[] = [
     links: [
       { label: "Paper", href: "https://doi.org/10.1016/j.econlet.2025.112360", category: "research" },
       { label: "VoxEU", href: "https://cepr.org/voxeu/columns/local-decline-and-populism", category: "authors" },
-      { label: "FAZ", href: "https://zeitung.faz.net/faz/wirtschaft/2025-04-07/naehrboden-fuer-populisten/1151252.html#verschenken", category: "authors" },
+      { label: "FAZ", href: "https://fazarchiv.faz.net/document?id=FAZ__b091da20112bf712b97f8a2987f762b9d8f89047", category: "authors" },
       { label: "FAZ — ‘Bald schrumpft die Menschheit’", href: "https://www.faz.net/aktuell/wirtschaft/geburtenraten-und-bevoelkerungsprognosen-bald-schrumpft-die-menschheit-110535133.html", category: "coverage" },
     ],
   },
@@ -139,8 +139,8 @@ export const research: ResearchItem[] = [
     summary: "Brexit produced large and widespread losses in output and household income, with especially large effects in prosperous and trade-integrated regions.",
     abstract: "We estimate the regional distribution of Brexit’s economic costs using synthetic controls for real gross value added and nominal gross disposable household income at several levels of geographic aggregation. Placebo-weighted counterfactuals cover treatment windows beginning after 2016 and after 2020. Around 70 per cent of local authority districts record output or income below their synthetic counterfactual. Losses are concentrated in initially prosperous and trade-integrated regions, especially London, the South East and Scotland. Brexit therefore reduced some regional disparities through larger declines in initially stronger regions.",
     links: [
-      { label: "Paper", href: "https://wrap.warwick.ac.uk/id/eprint/202321/", category: "research" },
-      { label: "Interactive results", href: "https://brexitcost.org/", category: "research" },
+      { label: "Paper", href: "https://www.brexitcost.org/brexitcost.pdf", category: "research" },
+      { label: "Interactive results", href: "https://www.brexitcost.org/", category: "research" },
       { label: "UKICE", href: "https://ukandeu.ac.uk/levelling-up-by-levelling-down-the-economic-and-political-costs-of-brexit/", category: "authors" },
       { label: "UKICE — ‘From Local to National’", href: "https://ukandeu.ac.uk/from-local-to-national-austerity-immigration-and-support-for-ukip/", category: "authors" },
       { label: "Warwick summary", href: "https://warwick.ac.uk/fac/soc/economics/news/2026/6/new_research_maps_the_regional_cost_of_brexit_uk_levelled_down_not_levelled_up/", category: "coverage" },
