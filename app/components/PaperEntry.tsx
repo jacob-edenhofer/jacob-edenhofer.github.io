@@ -10,10 +10,7 @@ export function PaperEntry({ paper }: { paper: ResearchItem }) {
   const paragraphs = paper.kind === "manuscript"
     ? paper.abstract.split(/\n\s*\n/)
     : [paper.abstract.replace(/\s*\n\s*/g, " ")];
-  const hasMediaCoverage = paper.links.some((link) => link.category === "coverage");
-  const primaryLinks = hasMediaCoverage
-    ? paper.links.filter((link) => link.category === "research")
-    : paper.links;
+  const primaryLinks = paper.links.filter((link) => link.category === "research");
   const commentaryGroups = [
     { category: "authors", title: "By the authors" },
     { category: "coverage", title: "Media coverage" },
@@ -35,7 +32,7 @@ export function PaperEntry({ paper }: { paper: ResearchItem }) {
             ))}
           </div>
         )}
-        {hasMediaCoverage && (
+        {commentaryGroups.length > 0 && (
           <dl className="paper-link-groups">
             {commentaryGroups.map((group) => (
               <div className="paper-link-group" key={group.category}>

@@ -114,7 +114,7 @@ summary { color: var(--blue); cursor: pointer; font-size: .875rem; width: fit-co
 .paper-summary { font-size: 1rem; max-width: var(--text-width); margin: 14px 0; }
 .paper-links { display: flex; flex-wrap: wrap; gap: 7px 18px; margin-top: 12px; font-size: .875rem; }
 .paper-link-groups { margin: 12px 0 0; font-size: .875rem; }
-.paper-link-group { display: grid; grid-template-columns: 10em minmax(0, 1fr); gap: 4px 14px; margin-top: 8px; }
+.paper-link-group { display: grid; grid-template-columns: 10em minmax(0, 1fr); align-items: baseline; gap: 4px 14px; margin-top: 8px; }
 .paper-link-group dt { color: var(--muted); }
 .paper-link-group .paper-links { margin: 0; min-width: 0; }
 .abstract-toggle { margin-top: 12px; }
@@ -206,7 +206,7 @@ summary { color: var(--blue); cursor: pointer; font-size: .875rem; width: fit-co
   .hero-contact, .hero-academic, .hero-social { grid-column: 1 / -1; }
   .hero-academic { gap: 2px 24px; }
   .hero-social { display: none; }
-  .footer-links { display: grid; grid-template-columns: repeat(3, minmax(max-content, 1fr)); gap: 2px 8px; justify-items: start; }
+  .footer-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 24px; justify-items: start; }
   .paper-index, .programme-index, .paper-link-group .paper-links { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; justify-items: start; }
   .inline-links { gap: 2px 20px; }
   .grouping-control select { font-size: 1rem; min-height: 44px; }
@@ -220,13 +220,14 @@ summary { color: var(--blue); cursor: pointer; font-size: .875rem; width: fit-co
   .section-heading-inline { align-items: flex-start; }
 }
 @media (max-width: 359px) {
-  .footer-links, .inline-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 12px; justify-items: start; }
+  .inline-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 12px; justify-items: start; }
 }
 @media (pointer: coarse) and (min-width: 801px) {
   .site-nav a { padding-block: 10px; }
 }
 @media (pointer: coarse) and (min-width: 561px) {
-  .hero-academic a, .hero-social a, .footer-links a, .paper-links a, .paper-index a, .programme-index a { padding-block: 10px; }
+  .hero-academic a, .hero-social a, .footer-links a, .paper-index a, .programme-index a { padding-block: 10px; }
+  .paper-links a { padding-block: 4px; }
 }
 @media (pointer: coarse) {
   summary { padding-block: 8px; }
